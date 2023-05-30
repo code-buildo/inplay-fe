@@ -1,0 +1,124 @@
+.dashboard-wrapper {
+  width: 1024px;
+  height: 100vh;
+  margin: 0 auto;
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+
+  .header {
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    font-weight: 700;
+    color: #989898;
+  }
+
+  .table-wrapper {
+    padding: 0;
+    margin-bottom: 50px;
+    flex: 1;
+    display: flex;
+    overflow-y: auto;
+    flex-direction: column;
+    border-radius: 5px;
+    background-color: transparent;
+    grid-column: span 2;
+    color: #1d2226;
+
+    .table-row {
+      .league-header {
+        padding: 10px 20px;
+        display: flex;
+        align-items: center;
+        border-radius: 5px;
+
+        .league-emblem-wrapper {
+          width: 100px;
+
+          .league-emblem {
+            display: flex;
+            margin: auto;
+            height: auto;
+            max-height: 50px;
+            flex: 1;
+          }
+        }
+
+        .league-name {
+          font-size: 20px;
+          font-weight: 600;
+        }
+
+        .national-flag {
+          width: 20px;
+          height: 20px;
+          margin-left: 10px;
+          display: flex;
+          border-radius: 50%;
+          overflow: hidden;
+
+          img {
+            width: 100%;
+          }
+        }
+      }
+
+      .match-row {
+        padding: 10px 20px;
+        display: flex;
+        align-items: center;
+        background: #FFFFFF;
+
+        &:not(&:first-child) {
+          border-top: 1px solid #1d2226;
+        }
+
+        .match-participant {
+          flex: 1;
+          font-size: 18px;
+          font-weight: 500;
+          display: flex;
+          align-items: center;
+
+          img {
+            width: 40px;
+            margin: 0 20px;
+          }
+
+          &:first-child {
+            display: flex;
+            justify-content: flex-end;
+          }
+
+          &:last-child {
+            display: flex;
+            justify-content: flex-start;
+          }
+
+          .left-minutes {
+            margin-left: auto;
+            font-size: 14px;
+          }
+        }
+
+        .match-score {
+          width: 80px;
+          padding: 5px 10px;
+          display: flex;
+          gap: 10px;
+          justify-content: center;
+          align-items: center;
+          background: #F0F0F5;
+          border-radius: 20px;
+          font-size: 18px;
+          font-weight: 700;
+          color: #2993C1;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+.app {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  background: #F6F6F8;
+  overflow-y: auto;
+}
+
+body > iframe {
+  pointer-events: none;
+}
+
+div {
+  box-sizing: border-box;
+}
