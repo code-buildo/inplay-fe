@@ -59,7 +59,7 @@ const Dashboard: React.FC = () => {
                       const diff = moment(inPlay.starting_at_timestamp * 1000).diff(new Date(), "minutes");
                       return new Date(inPlay.starting_at_timestamp * 1000) > new Date()
                         ? `${diff} minute${diff > 1 ? "s" : ""} left to start`
-                        : `${diff * -1} min`;
+                        : inPlay.result_info || `${diff * -1} min`;
                     })()}
                   </div>
                 </div>
